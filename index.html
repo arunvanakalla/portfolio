@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arun Kumar Vanakalla - Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2c3e50;
+            --accent-color: #e74c3c;
+            --light-color: #ecf0f1;
+            --dark-color: #2c3e50;
+            --text-color: #333;
+            --text-light: #7f8c8d;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: var(--secondary-color);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .contact-info {
+            margin-top: 1rem;
+            font-size: 1rem;
+        }
+        
+        .social-links {
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .social-links a:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+        
+        section {
+            margin-bottom: 2.5rem;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        section h2 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--light-color);
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .skill-tag {
+            background: var(--light-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .education-item, .project {
+            margin-bottom: 1.5rem;
+        }
+        
+        .education-item h3, .project h3 {
+            color: var(--secondary-color);
+            margin-bottom: 0.3rem;
+        }
+        
+        .education-meta, .project-meta {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        .project-tech {
+            font-style: italic;
+            color: var(--primary-color);
+            margin: 0.5rem 0;
+        }
+        
+        .project-links {
+            margin-top: 0.5rem;
+        }
+        
+        .project-links a {
+            margin-right: 15px;
+            display: inline-block;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--dark-color);
+            color: white;
+            margin-top: 2rem;
+        }
+        
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .education-meta, .project-meta {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Arun Kumar Vanakalla</h1>
+            <p>Computer Science Graduate | Problem Solver | Developer</p>
+            <div class="contact-info">
+                <p>Hyderabad, India | 📞 8688750318 | ✉ arunkumarvanakalla@gmail.com</p>
+            </div>
+            <div class="social-links">
+                <a href="https://leetcode.com/u/arunkumarvanakalla/" target="_blank">LeetCode</a>
+                <a href="https://github.com/arunvanakalla" id="github-link" target="_blank">GitHub</a>
+                <!-- Add more social links as needed -->
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>An analytical problem-solver and recent B.Tech Computer Science graduate with a proven ability to tackle complex technical challenges. This skill is evidenced by solving over 300 algorithmic problems on LeetCode and is supported by a strong foundation in core CS fundamentals. Eager to apply these abilities to develop efficient and scalable software solutions.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">HTML/CSS</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">Data Structures</span>
+                <span class="skill-tag">Algorithms</span>
+                <span class="skill-tag">OOP</span>
+                <span class="skill-tag">Greedy Algorithms</span>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>B.Tech in Computer Science</h3>
+                <div class="education-meta">
+                    <span>Geethanjali College of Engineering and Technology, Hyderabad</span>
+                    <span>2022 — 2026</span>
+                </div>
+                <p>CGPA: 8.6/10</p>
+            </div>
+            
+            <div class="education-item">
+                <h3>Higher Secondary Education</h3>
+                <div class="education-meta">
+                    <span>Sri Chaitanya Junior College, Hyderabad</span>
+                    <span>2020 — 2022</span>
+                </div>
+                <p>Percentage: 97.2%</p>
+            </div>
+            
+            <div class="education-item">
+                <h3>Secondary Education</h3>
+                <div class="education-meta">
+                    <span>Dr. KKR Gowtham School, Hyderabad</span>
+                    <span>2020</span>
+                </div>
+                <p>CGPA: 10/10</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Amazon-Inspired Frontend Website</h3>
+                <div class="project-meta">
+                    <span class="project-tech">HTML, CSS, Flexbox, Font Awesome</span>
+                </div>
+                <ul>
+                    <li>Developed a responsive, static replica of the Amazon homepage</li>
+                    <li>Focused on layout accuracy, interactivity, and visual design</li>
+                </ul>
+                
+            </div>
+            
+            <div class="project">
+                <h3>Delivery Job Scheduler</h3>
+                <div class="project-meta">
+                    <span class="project-tech">Java, OOP, Greedy Algorithms, Data Structures</span>
+                </div>
+                <ul>
+                    <li>Created a Java-based system that uses a Greedy algorithm to schedule delivery jobs</li>
+                    <li>Optimized driver schedules to maximize profit within a fixed workday</li>
+                </ul>
+                
+            </div>
+            
+            <div class="project">
+                <h3>Advanced Profit-Maximizing Job Scheduler</h3>
+                <div class="project-meta">
+                    <span class="project-tech">Java, OOPS, Greedy Algorithms, Algorithmic Analysis</span>
+                </div>
+                <ul>
+                    <li>Engineered a console application to optimize a driver's route</li>
+                    <li>Prioritized jobs based on deadlines and distance for maximum profit</li>
+                </ul>
+                
+            </div>
+        </section>
+
+        <section id="certifications">
+            <h2>Certifications & Training</h2>
+            <ul>
+                <li>AI/ML Internship - Eduskill (2023)</li>
+                <li>Cantilever Labs Internship (2024)</li>
+            </ul>
+        </section>
+
+        <section id="leetcode">
+            <h2>Competitive Programming</h2>
+            <ul>
+                <li>Solved 300+ problems on LeetCode with focus on algorithms and data structures</li>
+                <li>Regular participant in coding contests</li>
+                <li>LeetCode Profile: <a href="https://leetcode.com/u/arunkumarvanakalla/" target="_blank">leetcode.com/u/arunkumarvanakalla</a></li>
+            </ul>
+        </section>
+    </div>
+
+    
+
+    <script>
+        
+        
+        // Set all GitHub links
+        document.getElementById('github-link').href = githubUrl;
+        document.getElementById('github-footer').href = githubUrl;
+        document.getElementById('github-project1').href = githubUrl;
+        document.getElementById('github-project2').href = githubUrl;
+        document.getElementById('github-project3').href = githubUrl;
+        
+        // Or set individual project links if they're in separate repositories
+        // document.getElementById('github-project1').href = "YOUR_PROJECT1_GITHUB_URL";
+        // document.getElementById('github-project2').href = "YOUR_PROJECT2_GITHUB_URL";
+        // document.getElementById('github-project3').href = "YOUR_PROJECT3_GITHUB_URL";
+    </script>
+</body>
+</html>
